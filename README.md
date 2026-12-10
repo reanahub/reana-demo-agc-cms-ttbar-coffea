@@ -154,7 +154,6 @@ its inputs, code, runtime environment, computational workflow steps and expected
 outputs:
 
 ```yaml
-version: 0.8.0
 inputs:
   files:
     - ttbar_analysis_reana.ipynb
